@@ -296,7 +296,7 @@ def logout():
 def generate_certificate_id():
 
     return (
-        f"ELR-{date.today().year}-"
+        f"RPAC-{date.today().year}-"
         f"{secrets.token_hex(4).upper()}"
     )
 
