@@ -1056,7 +1056,7 @@ def public_verification_page(
 
     st.write(
         f"**Contact:** "
-        f"{certificate.get('company_contact', COMPANY_CONTACT)}"
+        f"{certificate.get('company_contact', COMPANY_CONTACT_NUMBER)}"
     )
 
     st.write(
